@@ -1,5 +1,6 @@
 # github-fundamentals-training-template
 GitHubでのコード管理の基礎とGitHub Actionsを用いたCI/CDのトレーニング用リポジトリです。
+test
 ## Agenda
 
 - STEP 1. GitHubにおけるコード管理:Codespaces ＆ プルリクエスト
